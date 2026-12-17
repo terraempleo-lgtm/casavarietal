@@ -73,98 +73,6 @@
         linear-gradient(0deg, rgba(19, 54, 32, 0.42), transparent 55%);
     }
 
-    .postcosecha-section {
-      background: linear-gradient(135deg, #FAF8F5 0%, #FFFFFF 52%, #F2EEE6 100%);
-    }
-
-    .postcosecha-glass-card {
-      padding: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.88);
-      border-radius: 32px;
-      background: rgba(255, 255, 255, 0.52);
-      -webkit-backdrop-filter: blur(18px) saturate(125%);
-      backdrop-filter: blur(18px) saturate(125%);
-      box-shadow: 0 24px 70px rgba(36, 48, 40, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.82);
-      animation: glassFloat 8s ease-in-out infinite;
-    }
-
-    .postcosecha-image-viewport {
-      position: relative;
-      overflow: hidden;
-      aspect-ratio: 1.45 / 1;
-      border-radius: 24px;
-      background: #e8e1d7;
-    }
-
-    .postcosecha-image {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      animation: postcosechaPan 18s ease-in-out infinite alternate;
-      will-change: transform;
-    }
-
-    .postcosecha-image-viewport::after {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), transparent 48%, rgba(19, 54, 32, 0.08));
-      content: "";
-      pointer-events: none;
-    }
-
-    .postcosecha-glass-badge {
-      position: absolute;
-      z-index: 1;
-      top: 18px;
-      left: 18px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 14px;
-      border: 1px solid rgba(255, 255, 255, 0.76);
-      border-radius: 999px;
-      background: rgba(250, 248, 245, 0.76);
-      color: #1C4D2E;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
-    }
-
-    .postcosecha-detail {
-      padding: 16px;
-      border: 1px solid rgba(28, 77, 46, 0.1);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.68);
-    }
-
-    .postcosecha-detail span {
-      color: #C14F2B;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-    }
-
-    .postcosecha-detail p {
-      margin-top: 5px;
-      color: #243028;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    @keyframes postcosechaPan {
-      from { transform: scale(1.04) translateX(0); }
-      to { transform: scale(1.12) translateX(-1.5%); }
-    }
-
-    @keyframes glassFloat {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-7px); }
-    }
-
     @media (prefers-reduced-motion: reduce) {
       .hero-background-video {
         display: none;
@@ -174,15 +82,6 @@
         background-image: linear-gradient(rgba(19, 54, 32, 0.55), rgba(19, 54, 32, 0.75)), url('/casavarietal/media/cafe-finca-poster.jpg');
         background-position: center;
         background-size: cover;
-      }
-
-      .postcosecha-glass-card,
-      .postcosecha-image {
-        animation: none;
-      }
-
-      .postcosecha-image {
-        transform: none;
       }
     }
 
@@ -281,7 +180,6 @@
         <nav class="hidden lg:flex items-center gap-9" aria-label="Navegación principal">
           <a href="#servicios" class="nav-link text-sm font-medium text-charcoal/85 hover:text-forest transition-colors">Servicios</a>
           <a href="#especialidad" class="nav-link text-sm font-medium text-charcoal/85 hover:text-forest transition-colors">Especialidad</a>
-          <a href="#beneficio" class="nav-link text-sm font-medium text-charcoal/85 hover:text-forest transition-colors">Postcosecha</a>
           <a href="#proceso" class="nav-link text-sm font-medium text-charcoal/85 hover:text-forest transition-colors">Proceso</a>
           <a href="#nosotros" class="nav-link text-sm font-medium text-charcoal/85 hover:text-forest transition-colors">Nosotros</a>
           <a href="#contacto" class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all duration-300">
@@ -307,7 +205,6 @@
       <nav class="flex flex-col gap-4">
         <a href="#servicios" class="mobile-link text-base font-medium text-charcoal hover:text-forest py-1">Servicios</a>
         <a href="#especialidad" class="mobile-link text-base font-medium text-charcoal hover:text-forest py-1">Especialidad</a>
-        <a href="#beneficio" class="mobile-link text-base font-medium text-charcoal hover:text-forest py-1">Postcosecha</a>
         <a href="#proceso" class="mobile-link text-base font-medium text-charcoal hover:text-forest py-1">Proceso</a>
         <a href="#nosotros" class="mobile-link text-base font-medium text-charcoal hover:text-forest py-1">Nosotros</a>
         <a href="#contacto" class="mobile-link mt-2 inline-flex justify-center items-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white text-base font-semibold px-6 py-3 rounded-full transition-colors">
@@ -595,67 +492,7 @@
     </section>
 
     <!-- ====================================================================== -->
-    <!-- 5. SECCIÓN "BENEFICIO DE CAFÉ"                                         -->
-    <!-- ====================================================================== -->
-    <section id="beneficio" class="postcosecha-section py-20 sm:py-28 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          <div class="lg:col-span-5 reveal">
-            <span class="text-xs font-semibold tracking-[0.2em] uppercase text-terracotta">Cuidado de postcosecha</span>
-            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-forest mt-3 leading-tight">
-              El cuidado del café continúa después de la cosecha
-            </h2>
-            <p class="text-charcoal/75 mt-5 text-base sm:text-lg leading-relaxed">
-              Cada lote merece atención desde su recepción. Un proceso ordenado ayuda a cuidar la limpieza, la calidad y la trazabilidad del café de especialidad.
-            </p>
-            <div class="grid grid-cols-2 gap-3 mt-8">
-              <div class="postcosecha-detail">
-                <span>01</span>
-                <p>Recepción cuidadosa</p>
-              </div>
-              <div class="postcosecha-detail">
-                <span>02</span>
-                <p>Calidad por lote</p>
-              </div>
-            </div>
-            <a href="#contacto" class="inline-flex items-center gap-2 mt-8 text-sm font-semibold text-forest hover:text-terracotta transition-colors">
-              Conversemos sobre tu cosecha
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
-            </a>
-          </div>
-
-          <div class="lg:col-span-7 reveal reveal-delay-2">
-            <figure class="postcosecha-glass-card">
-              <div class="postcosecha-image-viewport">
-                <img
-                  class="postcosecha-image"
-                  src="/casavarietal/media/beneficio-postcosecha.jpg"
-                  alt="Café recién recibido durante el proceso de beneficio en una finca"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div class="postcosecha-glass-badge">
-                  <span class="w-2 h-2 rounded-full bg-terracotta" aria-hidden="true"></span>
-                  Proceso en finca
-                </div>
-              </div>
-              <figcaption class="flex items-center justify-between gap-4 px-4 py-4 sm:px-5">
-                <div>
-                  <p class="font-serif text-xl font-semibold text-forest">Del fruto al grano</p>
-                  <p class="text-xs text-charcoal/65 mt-1">Cuidado atento en cada etapa</p>
-                </div>
-                <span class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-forest/10 bg-white/70 text-terracotta" aria-hidden="true">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3.75c-4.56 0-8.25 3.1-8.25 6.93 0 3.82 3.69 6.92 8.25 6.92s8.25-3.1 8.25-6.92c0-3.83-3.69-6.93-8.25-6.93Zm0 0c-1.6 1.8-2.4 4.1-2.4 6.93 0 2.82.8 5.12 2.4 6.92m0-13.85c1.6 1.8 2.4 4.1 2.4 6.93 0 2.82-.8 5.12-2.4 6.92M4.3 8.2h15.4m-15.4 5h15.4"/></svg>
-                </span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================== -->
-    <!-- 6. SECCIÓN "CÓMO TRABAJAMOS"                                           -->
+    <!-- 5. SECCIÓN "CÓMO TRABAJAMOS"                                           -->
     <!-- ====================================================================== -->
     <section id="proceso" class="py-20 sm:py-28 bg-parchment">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
@@ -707,7 +544,7 @@
     </section>
 
     <!-- ====================================================================== -->
-    <!-- 7. SECCIÓN "NUESTRA HISTORIA · FUNDADA EN 2017"                        -->
+    <!-- 6. SECCIÓN "NUESTRA HISTORIA · FUNDADA EN 2017"                        -->
     <!-- ====================================================================== -->
     <section id="nosotros" class="py-20 sm:py-24 bg-forest-dark text-white relative overflow-hidden">
       <svg class="pointer-events-none absolute right-0 top-0 h-full w-96 opacity-[0.04]" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -733,7 +570,7 @@
     </section>
 
     <!-- ====================================================================== -->
-    <!-- 8. SECCIÓN DE CONTACTO / COTIZACIÓN INTERACTIVA                        -->
+    <!-- 7. SECCIÓN DE CONTACTO / COTIZACIÓN INTERACTIVA                        -->
     <!-- ====================================================================== -->
     <section id="contacto" class="py-20 sm:py-28 bg-parchment">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
@@ -871,7 +708,7 @@
   </main>
 
   <!-- ====================================================================== -->
-  <!-- 9. FOOTER                                                              -->
+  <!-- 8. FOOTER                                                              -->
   <!-- ====================================================================== -->
   <footer class="bg-forest-dark text-parchment/80 border-t border-white/10">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-14">
@@ -912,7 +749,6 @@
           <ul class="space-y-2.5 text-sm">
             <li><a href="#servicios" class="hover:text-white transition-colors">Servicios Integrales</a></li>
             <li><a href="#especialidad" class="hover:text-white transition-colors">Café de Especialidad</a></li>
-            <li><a href="#beneficio" class="hover:text-white transition-colors">Postcosecha</a></li>
             <li><a href="#proceso" class="hover:text-white transition-colors">Cómo Trabajamos</a></li>
             <li><a href="#nosotros" class="hover:text-white transition-colors">Nuestra Historia</a></li>
             <li><a href="#contacto" class="hover:text-white transition-colors">Cotizar Operación</a></li>
