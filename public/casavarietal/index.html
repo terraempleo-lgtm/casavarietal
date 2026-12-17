@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Casa Varietal | Operadora de Servicios Agroindustriales</title>
   <meta name="description" content="Casa Varietal (Fundada en 2017): operadora de servicios agroindustriales con enfoque en café de especialidad. Gestión de personal, transporte, maquinaria y operación total de tu finca cafetera." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,6 +52,37 @@
 
     h1, h2, h3, .font-display {
       font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .hero-background-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 52%;
+      z-index: 0;
+    }
+
+    .hero-background-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(19, 54, 32, 0.88), rgba(19, 54, 32, 0.56) 65%, rgba(19, 54, 32, 0.4)),
+        linear-gradient(0deg, rgba(19, 54, 32, 0.42), transparent 55%);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-background-video {
+        display: none;
+      }
+
+      #inicio {
+        background-image: linear-gradient(rgba(19, 54, 32, 0.55), rgba(19, 54, 32, 0.75)), url('/casavarietal/media/cafe-finca-poster.jpg');
+        background-position: center;
+        background-size: cover;
+      }
     }
 
     /* Animación de entrada al hacer scroll */
@@ -187,6 +219,11 @@
     <!-- 2. HERO SECTION                                                        -->
     <!-- ====================================================================== -->
     <section id="inicio" class="relative bg-forest text-white overflow-hidden">
+      <video class="hero-background-video" autoplay muted loop playsinline preload="metadata" poster="/casavarietal/media/cafe-finca-poster.jpg" aria-hidden="true">
+        <source src="/casavarietal/media/cafe-finca.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-background-overlay" aria-hidden="true"></div>
+
       <!-- Detalles orgánicos de fondo en SVG sutil -->
       <svg class="pointer-events-none absolute -right-24 -top-16 w-[520px] h-[520px] opacity-[0.06]" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <path d="M50 350C120 180 200 120 350 70" stroke="#FAF8F5" stroke-width="2"/>
@@ -199,7 +236,7 @@
         <path d="M40 240C100 120 145 80 200 80C255 80 300 120 360 240" stroke="#FAF8F5" stroke-width="2"/>
       </svg>
 
-      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-20 sm:py-28 lg:py-32">
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-20 sm:py-28 lg:py-32">
         <div class="max-w-3xl">
           <!-- Etiqueta superior -->
           <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm mb-8 reveal">
@@ -566,6 +603,16 @@
                 <div>
                   <p class="text-sm font-semibold text-forest">Atención personalizada</p>
                   <p class="text-sm text-charcoal/75">Diagnóstico en finca acorde a tus ciclos de cosecha</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-forest/10 text-forest flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 4.5A2.25 2.25 0 0 1 4.5 2.25h2.06a2.25 2.25 0 0 1 2.2 1.78l.5 2.26a2.25 2.25 0 0 1-.57 2.11l-1.2 1.2a16.5 16.5 0 0 0 7.16 7.16l1.2-1.2a2.25 2.25 0 0 1 2.11-.57l2.26.5a2.25 2.25 0 0 1 1.78 2.2v2.06A2.25 2.25 0 0 1 19.5 22.5h-.75C9.21 22.5 1.5 14.79 1.5 5.25V4.5Z"/></svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-forest">Teléfono / WhatsApp</p>
+                  <a href="tel:+573045235451" class="text-sm text-charcoal/75 hover:text-forest transition-colors">+57 304 523 5451</a>
+                  <div><a href="https://wa.me/573045235451" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-terracotta hover:underline">Escríbenos por WhatsApp</a></div>
                 </div>
               </div>
             </div>
