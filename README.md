@@ -9,3 +9,5 @@ Importa este repositorio en Vercel con el directorio raíz del proyecto configur
 El formulario de cotización actualmente muestra una confirmación en el navegador; todavía no envía la solicitud a un correo ni a un backend.
 
 El video de fondo y su imagen de portada provienen de [Pexels](https://www.pexels.com/video/cafe-20207942/) y se usan bajo la [licencia Pexels](https://www.pexels.com/license/). Autor del video: Johnny Bermudez.
+
+Las fotos de cerezas y selección manual en la sección de café de especialidad fueron proporcionadas por el usuario y se conservan sin modificar.
