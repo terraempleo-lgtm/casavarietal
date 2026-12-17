@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/public/casavarietal/index.html"
+      "destination": "/casavarietal/index.html"
     }
   ]
 }
